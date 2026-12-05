@@ -1,0 +1,41 @@
+email_text,label
+"Hello Maya, attached is the agenda for our team meeting tomorrow at 10 AM. Regards, Priya",Safe
+"Your monthly electricity bill is ready. Sign in through the official app to view your statement.",Safe
+"Thank you for your order. Your receipt is available in your account order history.",Safe
+"The library book you borrowed is due next Monday. You can renew it through the library portal.",Safe
+"Hi team, please review the project notes before Friday's discussion. Thank you.",Safe
+"Your appointment is confirmed for 3 PM on Tuesday. Call the clinic using the number on your card if you need to reschedule.",Safe
+"A new payslip has been added to the employee portal. Open the portal using your usual bookmark.",Safe
+"Your course registration was received. The confirmation is available in the student portal.",Safe
+"Reminder: the department seminar begins at 11 AM in Room 204. We hope to see you there.",Safe
+"Your package has been delivered to the reception desk. Contact the courier through its official app if needed.",Safe
+"Hi Alex, I shared the presentation in our normal team drive. Please add your comments when convenient.",Safe
+"Your subscription renewal is scheduled for next month. Manage your plan in the official account settings.",Safe
+"The school office will be closed on Friday for maintenance. Normal hours resume Monday.",Safe
+"Thanks for contacting support. Your request number is 48291. We will reply within two business days.",Safe
+"Your travel itinerary is ready. Sign in to the airline website using your saved bookmark to review it.",Safe
+"Please find the minutes from today's meeting attached. Best, Jordan",Safe
+"Your bank statement is available in online banking. Open the official banking app to view it.",Safe
+"The software update is available in your device settings. Install it when convenient.",Safe
+"Your library account has a new notice. Visit the library website by typing its known address yourself.",Safe
+"The community event starts at 6 PM on Saturday. Registration details are on the organizer's official page.",Safe
+"URGENT! Your account will be suspended today. Verify your password immediately at http://example.invalid/login",Phishing
+"You have won a prize. Claim your reward now by entering your bank details at http://example.invalid/claim",Phishing
+"We detected unusual activity. Confirm your account credentials immediately using this link: http://example.invalid/verify",Phishing
+"Final warning: your mailbox will be deleted. Click now to restore access and avoid permanent loss.",Phishing
+"Your payment failed. Update your card number and security code immediately at http://example.invalid/billing",Phishing
+"Congratulations! You are selected for a cash gift. Pay a small processing fee to receive it today.",Phishing
+"Action required: your package is on hold. Pay the release fee now through http://example.invalid/delivery",Phishing
+"Your account access expires in one hour. Login now and confirm your password to prevent closure.",Phishing
+"We cannot deliver your refund until you provide your bank account details. Reply immediately.",Phishing
+"Security alert: click this link to unlock your account and avoid suspension: http://example.invalid/unlock",Phishing
+"You have an unpaid invoice. Open the attachment and enable macros to see the payment details.",Phishing
+"Your payroll is blocked. Send your employee password to this email address to restore payment.",Phishing
+"A confidential document is waiting. Sign in here immediately to view it: http://example.invalid/document",Phishing
+"Your cloud storage is full and files will be erased today. Verify your login at http://example.invalid/storage",Phishing
+"We are from technical support. Install this unknown program and share the access code now.",Phishing
+"You are eligible for a tax refund. Submit your card information immediately to receive the money.",Phishing
+"Your social media account has violated rules. Appeal now by entering your password at http://example.invalid/appeal",Phishing
+"Immediate action required: your subscription is cancelled unless you confirm payment details now.",Phishing
+"Your parcel could not be delivered. Confirm your identity and pay a fee at http://example.invalid/track",Phishing
+"Dear user, unusual login detected. Reply with your one-time code so we can secure your account.",Phishing
