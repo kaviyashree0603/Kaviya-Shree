@@ -11,7 +11,7 @@ def home():
       <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>My First Cloud App</title>
+        <title>Cloud App v2.0</title>
         <style>
           body { font-family: Arial, sans-serif; max-width: 720px; margin: 12vh auto; padding: 24px; line-height: 1.6; color: #243047; }
           main { border: 1px solid #dce3ee; border-radius: 16px; padding: 28px; }
@@ -20,8 +20,8 @@ def home():
       </head>
       <body>
         <main>
-          <h1>My First Cloud Deployment ☁️</h1>
-          <p>This Python Flask application is running on a cloud hosting platform.</p>
+          <h1>Cloud App v2.0 ☁️</h1>
+          <p>Version 2.0 — built, tested, and containerized with an automated CI/CD pipeline.</p>
           <p>Check the <code>/health</code> endpoint to see the application's status.</p>
         </main>
       </body>
