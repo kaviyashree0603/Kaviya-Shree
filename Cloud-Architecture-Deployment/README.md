@@ -154,3 +154,34 @@ Do not use fabricated terminal output as evidence. The screenshots must be captu
 ## Technologies
 
 Python, Flask, Gunicorn, Docker, GitHub, Render.
+
+
+## Project 05: Automated GitHub Actions CI/CD
+
+Workflow: `.github/workflows/cicd.yml`. It runs Ruff lint, Flask unit tests, a Docker build, and then triggers Render on pushes to `main` if the secret is configured.
+
+### Configure Render deploy hook
+1. Create a Deploy Hook in your Render web service and copy its URL.
+2. In GitHub open **Settings → Secrets and variables → Actions → New repository secret**.
+3. Name it `RENDER_DEPLOY_HOOK` and paste the URL. Never commit the URL into code or README.
+4. Push to `main`; the workflow will run tests and build the Docker image before triggering deployment.
+
+### Local checks
+```bash
+cd Cloud-Architecture-Deployment
+pip install -r requirements.txt pytest ruff
+ruff check app.py tests
+pytest -q
+cd ..
+docker build -t cloud-architecture-demo:local Cloud-Architecture-Deployment
+```
+
+### Screenshots to add after running
+Save genuine evidence under `Cloud-Architecture-Deployment/screenshots/`: `ci-green.png` (green Actions run), `docker-build.png` (successful image build), and `live-health.png` (actual public `/health` response).
+
+- [x] Workflow, tests, and Docker build job committed
+- [ ] Configure `RENDER_DEPLOY_HOOK` in GitHub Actions secrets
+- [ ] Confirm a green workflow run
+- [ ] Confirm live Render URL and add screenshots
+
+**Live application URL:** _Add your actual Render URL after deployment._
